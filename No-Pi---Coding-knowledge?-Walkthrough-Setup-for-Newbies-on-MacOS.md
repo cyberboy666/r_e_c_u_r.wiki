@@ -98,16 +98,23 @@ changed the order to CAB instead of ABC.
 
 These files don't respond and are just in the way, so what you can do is follow the sagely code of Tristan Rowley. He helped me through this over a chain of Facebook posts.
 
-a. `sudo pi@raspberrypi.local`
+`sudo pi@raspberrypi.local`
 password: raspberry
-b. `cd r_e_c_u_r`
-c. `patch -p1`
-d. Copy this whole thing in, e-mail headers and all. cmd+a, cmd+c
+
+`cd r_e_c_u_r`
+
+`patch -p1`
+
+Copy this whole thing in, e-mail headers and all. cmd+a, cmd+c
 [Tristan's Code](https://gist.github.com/doctea/89dba21c308d2bd9a4a74fe663177b1c)
-e. Paste that into Terminal
-f. press CTRL D , a few times if it doesn't respond. 
-g. if it prompts you, press n then enter. repeat if necessary.
-e. `sudo reboot`
+
+Paste that into Terminal
+
+press CTRL D , a few times if it doesn't respond. 
+
+if it prompts you, press n then enter. repeat if necessary.
+
+`sudo reboot`
 
 Hope this helps! Thanks Tim! Thanks Tristan!
 
