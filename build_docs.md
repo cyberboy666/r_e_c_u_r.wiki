@@ -136,7 +136,7 @@ r_e_c_u_r looking happy among friends !
 [main parts]: images/build_all.jpg
 [csi capture parts]: images/csi_capture_parts.jpg
 [usb capture parts]: images/usb_capture_parts.jpg
-[raspberry pi screen]: https://www.aliexpress.com/item/3-5-Inch-TFT-LCD-Moudle-For-Raspberry-Pi-2-Model-B-RPI-B-raspberry-pi/32707058182.html
+[raspberry pi screen]: https://www.waveshare.com/3.5inch-rpi-lcd-a.htm
 [usb keypad (AliExpress)]:https://www.aliexpress.com/item/USB-Wireless-Numeric-Keypad-19-Keys-Numpad-Number-Pad-Wireless-2-4GHz-Mini-Receiver-for-Laptop/32821720854.html
 [usb keypad (Amazon)]:https://www.amazon.com/gp/product/B076GZDC14/
 [raspberry pi camera]:https://www.aliexpress.com/item/RPI2-raspberry-pi-2-model-b-b-plus-camera-5-million-pixels-professional-ip-webcam-module/32403602769.html
