@@ -152,6 +152,17 @@ HOWEVER, i have also noticed that this lag can happen even with longer clips som
 
 </details>
 
+<details>
+<summary>How do i get a decent shell over HDMI to poke around raspbian and the configuration files?</summary> 
+
+## How do i get a decent shell over HDMI to poke around raspbian and the configuration files?
+
+1. Enable DEV_MODE_RESET
+2. Boot *without* full keyboard
+3. Plugin keyboard and press `.` to close r_e_c_u_r
+4. Your now at the raspbian desktop, if you have a mouse, hover to the bottom. If you don't ctr-alt-t will open a terminal
+</details>
+
 
 <details>
 <summary>something ?</summary> 
