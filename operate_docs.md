@@ -95,7 +95,7 @@ live video-input is possible for _previewing_ and _recording_. this can be enabl
 - `usb` ; with this setting the recur attempts to read video from an attached usb source. integration, quality and performance is less predictable but i have tried it using these [cheap ezycap] dongles with some (lofi) success.
 
 
-<img src="operating_examples/capture_example.jpg" width="700">
+<img src="images/capture_example.jpg" width="700">
 
 with `capture` enabled in the settings you can toggle _preview_ by pressing the `⦿` key. the capture input will take priority over any video-samples playing.
 pressing `FN + ⦿` will toggle sample recording. this can be enabled with or without `preview` on. the state of capture is displayed on the `PLAYER` display between the NOW and NEXT.
@@ -113,7 +113,7 @@ the _usb-numpad_ is a convenient way to manually trigger __discrete actions__ wi
 this is where alternative user-input options are useful.
 (another use is to sequence recur using external gear)
 
-<img src="operating_examples/midi_example.jpg" width="700">
+<img src="images/midi_example.jpg" width="700">
 
 ### usb-midi
 
@@ -133,7 +133,7 @@ fragment shaders are small text-files of glsl-code that can tell your graphics c
 
  recur can `load` a shader in a similar way to loading a sample, allowing you to trigger them and update their `parameters` in real time.
 
-<img src="operating_examples/shader_example.jpg" width="700">
+<img src="images/shader_example.jpg" width="700">
 
 ensure that `shaders` is enabled in the settings and then use `DSPLY` to cycle to the `SHADER` display mode.
 here you can navigate folders and files using `<` `>` and `■` same as `BROWSER/SETTINGS`. selecting a shader (`■`) will `load` it, and pressing `FN + 6` will toggle it on and off.
@@ -178,7 +178,7 @@ recur was created to try loop videos seamlessly. it does this by using two video
 - `seamless` is the default behavior described above
 - `parallel` : in this mode when the current player finishes it takes a moment to load the next sample itself. there is no `SWITCH` action and pressing a `SLOT` key will start loading the corresponding sample into this player immediately.
 
-<img src="operating_examples/parallel_example.jpg" width="700">
+<img src="images/parallel_example.jpg" width="700">
 
 introducing __parallel__ mode also allows the possibility of having two different samples playing at the same time (using roughly the same amount of memory as one in _loop_ mode). to access the second (`NEXT`) player press `FN + ->` (player switch). you can tell which player is selected by the colour of the player bar - yellow for now, cyan for next. with _next_ player selected you can load, seek, toggle_pause the same as normal. pressing the `->` key now will 'switch' which player is displaying. (`FN + ■` can manually toggle_show for the current player)
 
@@ -227,7 +227,7 @@ from the __FRAME_SAMPLER__ display:
 - `a3` will set the _start_ frame of current detour
 - `a4` will set the _end_ frame of current detour
 
-<img src="operating_examples/detour_example.jpg" width="700">
+<img src="images/detour_example.jpg" width="700">
 
 this program uses the _mix_shader_ to select the input. there is also the option to use a `1-input` shader in this chain  - either `before` the mix (only on _sampler-input_) or `after` (nice for feedbacky effects). this shader can be selected and toggled in the usual `SHADER` display.
 </details>
