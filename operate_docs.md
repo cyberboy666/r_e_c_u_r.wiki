@@ -301,8 +301,8 @@ this program uses the _mix_shader_ to select the input. there is also the option
 
 </details>
 
-[json file]: https://github.com/langolierz/r_e_c_u_r/json_objects/keypad_action_mapping.json
-[midi-map]: https://github.com/langolierz/r_e_c_u_r/json_objects/midi_action_mapping.json
+[json file]: https://github.com/langolierz/r_e_c_u_r/blob/master/json_objects/keypad_action_mapping.json
+[midi-map]: https://github.com/langolierz/r_e_c_u_r/blob/master/json_objects/midi_action_mapping.json
 [build guide]: i_n_c_u_r_pcb
 [3.5mm trrs]: https://www.adafruit.com/product/2881
 [display_image]: images/display_parts.jpg
