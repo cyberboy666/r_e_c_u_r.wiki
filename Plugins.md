@@ -80,7 +80,9 @@ This example has three branches separated by the `&&`.  The first branch _invert
 This second example sets the shader param to the control vlaue and also recalls the value of 'B', passing to to the console to print (but you could also pass it to any other action or do further manipulation on it, etc)
 
 `f:float(0):|seek_to_location_on_player` - seek to 0 position on current clip
+
 `f:float(0.5):|seek_to_location_on_player` - seek to 0.5 position on current clip
+
 `f:rand():|seek_to_location_on_player` - seek to a random position on current clip
 
 # Developing new plugins
