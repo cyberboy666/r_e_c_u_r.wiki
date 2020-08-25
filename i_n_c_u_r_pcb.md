@@ -57,6 +57,13 @@ if you want RCA video out from the pi on this pcb a jumper needs to be run from 
 
 need to add some images and links to this guide !
 
+# stl files for enclosures and europanels
+
+in the [incur](https://github.com/langolierz/r_e_c_u_r/tree/dev/i_n_c_u_r_pcb) folder of the main repo you will find some 3d files created and shared by users to print inclosures / eurorack panels for this extention pcb
+
+- euro_panel [details](https://github.com/langolierz/r_e_c_u_r/blob/dev/i_n_c_u_r_pcb/I_n_c_u_r%20eurorack.pdf)
+- enclosure [file](https://github.com/langolierz/r_e_c_u_r/blob/dev/i_n_c_u_r_pcb/INCUR%20enclosure%20base.stl)
+
 [amazon]: https://www.amazon.com/2x20-pin-Female-Stacking-Header-Raspberry/dp/B071FT161B
 [these]: https://www.adafruit.com/product/2243
 
