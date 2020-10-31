@@ -163,6 +163,33 @@ HOWEVER, i have also noticed that this lag can happen even with longer clips som
 4. Your now at the raspbian desktop, if you have a mouse, hover to the bottom. If you don't ctr-alt-t will open a terminal
 </details>
 
+<details>
+<summary>Disable MacOS hidden files noise</summary> 
+
+follow these steps:
+* attach the usb stick
+* open a terminal
+* cd /Volumes/TheNameOfTheStick
+* touch .metadata_never_index
+
+Then to delete hidden files
+* open a terminal
+* open System Preferences -> Security & Privacy -> Privacy
+* Click on Full Disk Access
+* enable Terminal from the list on the right
+* cd /Volumes/TheNameOfTheStick
+* rm -rf .Spotlight-V100 .Trashes .fseventsd System Volume Information ._*
+* disable Terminal Full Disk Access from the Privacy control panel
+
+These actions are for: **1)** disable system metadata for the stick creating an empty file **2)** remove MacOS junk from the stick
+
+Do not delete _.metadata_never_index_ from the stick or you'll fall back in Finder's hell again.
+
+If you still have issue try disable Finder arrogance with these two commands:
+* sudo mdutil -i off -d /Volumes/TheNameOfTheStick
+* defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
+
+</details>
 
 <details>
 <summary>something ?</summary> 
