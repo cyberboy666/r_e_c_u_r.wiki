@@ -178,7 +178,7 @@ Then to delete hidden files
 * Click on Full Disk Access
 * enable Terminal from the list on the right
 * cd /Volumes/TheNameOfTheStick
-* rm -rf .Spotlight-V100 .Trashes .fseventsd System Volume Information ._*
+* rm -rf .Spotlight-V100 .Trashes .fseventsd System\ Volume\ Information ._*
 * disable Terminal Full Disk Access from the Privacy control panel
 
 These actions are for: **1)** disable system metadata for the stick creating an empty file **2)** remove MacOS junk from the stick
