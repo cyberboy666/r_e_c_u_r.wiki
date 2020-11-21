@@ -69,3 +69,9 @@ Custom Eurorack panel !
 ### Javier Plano
 
 ![javier_plano](user_pics/javier_plano.jpg)
+
+### Simon Häger
+
+Metal part from a discarded tray and wooden sides. Here seen with playmate Lzx Vidiot.
+
+![image](https://user-images.githubusercontent.com/12017938/99877421-69b3a300-2bfe-11eb-9a5a-8842581bf916.png)
