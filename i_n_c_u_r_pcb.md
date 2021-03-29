@@ -4,8 +4,6 @@ this is an optional custom extension board for r_e_c_u_r. it adds 1x DIN  (seria
 
 _disclaimer: this is a fun diy project, but dont forget there are other ways to getting serial and cv control over recur parameters. USB midi is supported without any extras. other [diy] and [commercial] products exist that convert cv to midi, and serial to USB. in my opinion a general solution for cv-to-usb-midi applied to recur is more useful than a specific board that only works with recur_
 
-this extension is currently not for sale, assembled, as a kit or as a pcb. it is possible i will offer some projects for sale in the future but for now my priory is on education and community not running a business.
-
 ## diy wiring
 
 the [schematic] for this circuit shows exactly how the components are connected. from this you could try creating the circuit on breadboard, stripboard or even etching it yourself. if you take this route you may need to solder some wires to the GPIO pins on the bottom of the raspberry pi as some pins are covered by the screen.
@@ -14,7 +12,7 @@ add pictures here
 
 ## pcb fabrication
 
-instead of buying a pcb from me another option is to get some fabricated yourself. you need to send some [gerber] files to a fab house and they will print the boards and send them to you. the pcb size is 100x100mm and the default options are fine. i often use [seeedstudio] because they are reliable, cheap and give you an option of colours. remember though that the cheapest Chinese fab houses are not always the most ethical or environmently friendly - if you can afford it consider supporting local companies. often pcbs can only be ordered in batches of 5 or 10. If you are getting boards printed please share any spares with the community, either locally or via the facebook group.
+instead of buying a pcb from me another option is to get some fabricated yourself. you need to send some [gerber] files to a fab house and they will print the boards and send them to you. the pcb size is 100x100mm and the default options are fine. i often use [jlcpcb] because they are reliable, cheap and give you an option of colours. remember though that the cheapest Chinese fab houses are not always the most ethical or environmently friendly - if you can afford it consider supporting local companies. often pcbs can only be ordered in batches of 5 or 10. If you are getting boards printed please share any spares with the community, either locally or via the facebook group.
 
 
 ## BOM
@@ -34,7 +32,7 @@ J1, J2, J3, J4 | 4 | 3.5MM_JACK | THONKICONN | from thonk or 50pc from modular a
 J5 | 1 | MIDI_DIN_IN | SD-50BV | mouser
 J6 | 1 | 1X1_PIN_HEADER | - | -
 J7 | 1 | RCA_JACK | RCJ-024 | mouser or ali
-J8 | 1 | 20X2_PIN_HEADER | tall long stacking header | from [amazon] like this - the tall is needed to clear the ethernet port
+J8 | 1 | 20X2_PIN_HEADER | tall long stacking header | adafruit ones from [mouser](https://eu.mouser.com/ProductDetail/Adafruit/1979?qs=GURawfaeGuAYMxpXA2w8sQ%3D%3D) like this - the tall is needed to clear the ethernet port
 
 ### OPTIONAL :
 - some long enough screws and spacers note:measure these to hold it together.
@@ -64,11 +62,9 @@ in the [incur](https://github.com/langolierz/r_e_c_u_r/tree/dev/i_n_c_u_r_pcb) f
 - euro_panel [details](https://github.com/langolierz/r_e_c_u_r/blob/dev/i_n_c_u_r_pcb/I_n_c_u_r%20eurorack.pdf)
 - enclosure [file](https://github.com/langolierz/r_e_c_u_r/blob/dev/i_n_c_u_r_pcb/INCUR%20enclosure%20base.stl)
 
-[amazon]: https://www.amazon.com/2x20-pin-Female-Stacking-Header-Raspberry/dp/B071FT161B
-[these]: https://www.adafruit.com/product/2243
 
 [diy]: http://aemodular.boards.net/thread/141/simple-cv-midi-converter-arduino?page=1&scrollTo=821
 [commercial]: https://www.befaco.org/en/vcmc/ 
 [schematic]: https://github.com/langolierz/r_e_c_u_r/i_n_c_u_r_pcb/incur_board_schematic.pdf
 [gerber]: https://github.com/langolierz//r_e_c_u_r/i_n_c_u_r_pcb/incur_pcbV5.zip
-[seeedstudio]: https://www.seeedstudio.com/fusion_pcb.html
+[jlcpcb]: https://jlcpcb.com/
