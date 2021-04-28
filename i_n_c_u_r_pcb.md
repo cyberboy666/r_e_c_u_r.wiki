@@ -51,7 +51,7 @@ finally place the pots and jacks.
 
 ### rca video-out
 
-if you want RCA video out from the pi on this pcb a jumper needs to be run from _J6_ to the composite video out on the raspberry pi board. on pi0 this is a labelled pin, however on pi3 you will need to solder directly to the board. i used a header-cable, cut one side to be soldered.
+if you want RCA video out from the pi on this pcb a jumper needs to be run from _J6_ to the composite video out on the raspberry pi board. on pi0 this is a labelled pin, however on pi3 you will need to solder directly to the board. i used a header-cable, cut one side to be soldered. The pin on pi3 is marked as PP24.
 
 need to add some images and links to this guide !
 
@@ -65,6 +65,6 @@ in the [incur](https://github.com/langolierz/r_e_c_u_r/tree/dev/i_n_c_u_r_pcb) f
 
 [diy]: http://aemodular.boards.net/thread/141/simple-cv-midi-converter-arduino?page=1&scrollTo=821
 [commercial]: https://www.befaco.org/en/vcmc/ 
-[schematic]: https://github.com/langolierz/r_e_c_u_r/i_n_c_u_r_pcb/incur_board_schematic.pdf
+[schematic]: https://github.com/langolierz/r_e_c_u_r/blob/master/i_n_c_u_r_pcb/incur_board_schematic.pdf
 [gerber]: https://github.com/langolierz//r_e_c_u_r/i_n_c_u_r_pcb/incur_pcbV5.zip
 [jlcpcb]: https://jlcpcb.com/
