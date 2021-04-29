@@ -24,4 +24,4 @@ recur_2.1.0 is the new experimental firmware. here are some details about what i
 
 ### note about wlan connection
 
-if you have connected your recur to your home internet you may have needed to add your network name and password to a file `/etc/wpa_supplicant/wpa_supplicant.conf` ; now that we have two different connections _wlan_ and _access-point_ , you will need to add your home network to the file `etc/wpa_supplicant-wlan.conf`
+if you have connected your recur to your home internet you may have needed to add your network name and password to a file `/etc/wpa_supplicant/wpa_supplicant.conf` ; now that we have two different connections _wlan_ and _access-point_ , you will need to add your home network to the file ~~`etc/wpa_supplicant-wlan.conf`~~ `/etc/wpa_supplicant/wpa_supplicant-wlan0.conf`
