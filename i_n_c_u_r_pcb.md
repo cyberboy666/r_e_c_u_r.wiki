@@ -1,5 +1,7 @@
 # i_n_c_u_r
 
+__this extension project now has its own repo with upto date info [here](https://github.com/cyberboy666/i_n_c_u_r)__
+
 this is an optional custom extension board for r_e_c_u_r. it adds 1x DIN  (serial) midi input, 4x knobs and 4x CV analog inputs.
 
 _disclaimer: this is a fun diy project, but dont forget there are other ways to getting serial and cv control over recur parameters. USB midi is supported without any extras. other [diy] and [commercial] products exist that convert cv to midi, and serial to USB. in my opinion a general solution for cv-to-usb-midi applied to recur is more useful than a specific board that only works with recur_
