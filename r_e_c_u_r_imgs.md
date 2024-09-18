@@ -4,7 +4,7 @@ this is the source of truth for finding links to the latest recur-images. due to
 
 a beta release with a bunch of new stuff, send bug reports / thoughts to me. read these [release notes](recur-v2.1.0-release-notes) for details of whats new
 
-### [v2_0_2](https://drive.google.com/file/d/10KGXB51lWgq3Vw83noTYA6VME2TBx5J9/)
+### [v2_0_2](https://s3.eu-central-1.wasabisys.com/underscores-storage/recur2_0_2.img.gz)
 
 the latest stable image. 
 
