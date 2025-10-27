@@ -53,3 +53,4 @@ shader writing tutorials:
 [past feature exploring]: logs_of_feature_exploring
 [latest img]: r_e_c_u_r_imgs
 [convert a simple 1input shader from shadertoy]: tutorial_converting_simple_1input_shader_from_shadertoy
+[try out shaders on the web](https://github.com/konsumer/recurweb) - [example, mess with knob1](https://konsumer.js.org/recurweb/#konsumer/1e51bc1dea0929999ffe14ca15e8e43f/raw/2e0e4b6e519fd1c64d79009950214064daa54288/diatribes.glsl)
